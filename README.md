@@ -30,6 +30,12 @@
 - Logs, metrics and traces before the incident, not after
 - Documentation that a new teammate can follow on day one
 
+## Current focus
+
+- Type-safe APIs with TypeScript and NestJS
+- Faster, more reliable CI pipelines
+- Better observability for Node.js services
+
 ## Get in touch
 
 Open an issue on any of my repositories, or reach me through my GitHub profile.
